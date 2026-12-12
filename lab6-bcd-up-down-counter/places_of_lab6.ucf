@@ -1,0 +1,38 @@
+# UCF file for Nexys 3 board with variable names from lab6_top
+# Adapted from Nexys 3 reference materials
+
+# Clock signal
+NET "clk_100MHz" LOC = V10 | IOSTANDARD = LVCMOS33; # Bank = 0, pin name = IO_L21P_T3_DQS_14, Sch name = GCLK
+#NET "clk_100MHz" TNM_NET = sys_clk_pin;
+#TIMESPEC TS_sys_clk_pin = PERIOD sys_clk_pin 10000 kHz;
+
+# Slide Switches (8 switches, sw[7:0])
+NET "sw<7>" LOC = T5  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L30N_GCLK3, Sch name = SW0
+NET "sw<6>" LOC = V8  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L30P_GCLK4, Sch name = SW1
+NET "sw<5>" LOC = U8  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L31N_GCLK5, Sch name = SW2
+NET "sw<4>" LOC = N8  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L31P_GCLK6, Sch name = SW3
+NET "sw<3>" LOC = M8  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L32N_GCLK7, Sch name = SW4
+NET "sw<2>" LOC = V9  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L32P_GCLK8, Sch name = SW5
+NET "sw<1>" LOC = T9  | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L33N_GCLK9, Sch name = SW6
+NET "sw<0>" LOC = T10 | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L33P_GCLK10, Sch name = SW7
+
+# Buttons
+NET "btnl" LOC = C4  | IOSTANDARD = LVCMOS33; # Bank = 0, pin name = IO_L1N_VREF, Sch name = BTNL
+NET "btnu" LOC = A8  | IOSTANDARD = LVCMOS33; # Bank = 0, pin name = IO_L33N, Sch name = BTNU
+NET "btnd" LOC = C9  | IOSTANDARD = LVCMOS33; # Bank = 0, pin name = IO_L34N_GCLK18, Sch name = BTND
+
+# 7-Segment Display Cathodes (sseg_ca[7:0] includes DP, a-g)
+NET "sseg_ca<0>" LOC = T17 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L51P_M1DQ12, Sch name = CA
+NET "sseg_ca<1>" LOC = T18 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L51N_M1DQ13, Sch name = CB
+NET "sseg_ca<2>" LOC = U17 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L52P_M1DQ14, Sch name = CC
+NET "sseg_ca<3>" LOC = U18 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L52N_M1DQ15, Sch name = CD
+NET "sseg_ca<4>" LOC = M14 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L53P, Sch name = CE
+NET "sseg_ca<5>" LOC = N14 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L53N, Sch name = CF
+NET "sseg_ca<6>" LOC = L14 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L54P, Sch name = CG
+NET "sseg_ca<7>" LOC = M13 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L54N, Sch name = DP
+
+# 7-Segment Display Anodes (sseg_an[3:0] for 4 digits)
+NET "sseg_an<0>" LOC = N16 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L10P_M1DQ2, Sch name = AN0
+NET "sseg_an<1>" LOC = N15 | IOSTANDARD = LVCMOS33; # Bank = 1, pin name = IO_L10N_M1DQ3, Sch name = AN1
+NET "sseg_an<2>" LOC = P18 | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L28P_GCLK0, Sch name = AN2
+NET "sseg_an<3>" LOC = P17 | IOSTANDARD = LVCMOS33; # Bank = 2, pin name = IO_L28N_GCLK1, Sch name = AN3
